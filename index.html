@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Syed Moaz Altaf: video editor, content creator and social media. YouTube documentaries, event promos and reels.">
+<meta property="og:title" content="Syed Moaz Altaf Portfolio">
+<meta property="og:image" content="img/yt-452k.jpg">
+<title>Syed Moaz Altaf Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout: a sticker-board. Light pastel blocks with ink outlines and hard shadows; thumbnails do the talking. Single light look on purpose. */
+:root{
+  color-scheme:light;
+  --paper:#FFFBF4; --ink:#17141F; --muted:#5E5A6B;
+  --lilac:#E3D7FF; --mint:#C9F2DD; --butter:#FFEFA8; --pink:#FFD6E7; --sky:#CFE6FF;
+  --pop:#7B4DFF;
+  --display:"Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --body:"DM Sans", "Segoe UI", system-ui, sans-serif;
+  --shadow:4px 4px 0 var(--ink);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--ink)}
+img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pop);outline-offset:3px;border-radius:8px}
+
+.box{background:#fff;border:2px solid var(--ink);border-radius:18px;box-shadow:var(--shadow)}
+.chip{display:inline-block;align-self:flex-start;justify-self:start;font-weight:700;font-size:.82rem;padding:4px 12px;border:2px solid var(--ink);border-radius:999px;background:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 1rem var(--body);padding:12px 20px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.btn.main{background:var(--pop);color:#fff}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-block:48px 32px}
+.hero h1{font-size:clamp(2.8rem, 7vw, 5rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;background:var(--butter);padding:0 .12em;border-radius:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tags .chip:nth-child(1){background:var(--lilac)} .tags .chip:nth-child(2){background:var(--mint)} .tags .chip:nth-child(3){background:var(--pink)}
+.intro{font-size:1.15rem;color:var(--muted);margin-top:16px;max-width:38ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.collage{position:relative;min-height:340px}
+.collage img{position:absolute;width:68%;border:2px solid var(--ink);border-radius:14px;box-shadow:var(--shadow);aspect-ratio:16/9;object-fit:cover}
+.collage .a{left:0;top:0;transform:rotate(-4deg)}
+.collage .b{right:0;top:28%;transform:rotate(3deg)}
+.collage .c{left:12%;bottom:0;transform:rotate(-1deg)}
+.sticker{position:absolute;right:6%;top:-6px;background:var(--butter);border:2px solid var(--ink);border-radius:999px;padding:10px 16px;font:800 1.1rem var(--display);transform:rotate(8deg);box-shadow:3px 3px 0 var(--ink);z-index:2}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-block:12px 8px}
+.stat{padding:18px}
+.stat b{display:block;font:800 2rem var(--display);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.9rem}
+.stat:nth-child(1){background:var(--lilac)} .stat:nth-child(2){background:var(--mint)} .stat:nth-child(3){background:var(--sky)} .stat:nth-child(4){background:var(--pink)}
+
+section{padding-block:40px 8px}
+.head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.head h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:20px}
+
+/* Featured */
+.feature{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;padding:16px;background:var(--sky)}
+.feature video{width:100%;aspect-ratio:16/9;border-radius:12px;border:2px solid var(--ink);background:#000;display:block}
+.feature>div{min-width:0}
+.feature h3{font-size:1.5rem;margin-top:10px}
+.feature p{margin-top:8px}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.frames img{border:2px solid var(--ink);border-radius:8px;aspect-ratio:16/9;object-fit:cover}
+
+/* Thumbnail cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);overflow:hidden;min-width:0}
+.card .thumb{position:relative;border-bottom:2px solid var(--ink)}
+.card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card .len{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;font-weight:700;font-size:.78rem;padding:2px 8px;border-radius:6px}
+.card .views{position:absolute;left:10px;top:10px;background:var(--butter);border:2px solid var(--ink);font-weight:800;font-size:.85rem;padding:2px 10px;border-radius:999px}
+.card .txt{padding:14px 16px 16px;display:grid;gap:4px}
+.card h3{font-size:1.15rem}
+.card p{color:var(--muted);font-size:.92rem}
+a.card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+
+/* Channel row */
+.channel{display:grid;grid-template-columns:1fr 1.5fr;gap:18px;margin-bottom:18px}
+.channel .box{padding:20px}
+.channel .ch{background:var(--butter);display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}
+.channel .ch h3{font-size:1.6rem}
+.series{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+.series li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.series a{font-weight:700}
+.series span{color:var(--muted);font-size:.9rem}
+
+/* Link tiles (no thumbnail) */
+.tile{padding:20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;min-height:150px}
+.tile h3{font-size:1.25rem}
+.tile p{color:var(--muted);font-size:.92rem}
+.tile .go{margin-top:auto;font-weight:700}
+.t1{background:var(--mint)} .t2{background:var(--pink)} .t3{background:var(--lilac)} .t4{background:var(--butter)}
+a.tile:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+
+/* Experience */
+.exp{display:grid;gap:14px}
+.job{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 20px}
+.job .when{font-weight:700;font-variant-numeric:tabular-nums}
+.job h3{font-size:1.2rem}
+.job .org{color:var(--muted);margin:2px 0 6px}
+.job ul{margin:0;padding-left:18px;display:grid;gap:3px}
+.job>div{min-width:0}
+
+/* Skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills .chip{font-size:.95rem;padding:8px 14px}
+.skills .chip:nth-child(4n+1){background:var(--lilac)} .skills .chip:nth-child(4n+2){background:var(--mint)}
+.skills .chip:nth-child(4n+3){background:var(--butter)} .skills .chip:nth-child(4n){background:var(--pink)}
+
+.about{padding:24px;background:#fff;display:grid;gap:12px}
+.about p{max-width:66ch}
+
+footer{margin-block:48px 56px;padding:28px;background:var(--lilac)}
+footer h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.email{font-weight:700;font-size:1.05rem;user-select:all;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:10px 16px}
+.copied{font-size:.9rem;color:var(--muted)}
+
+@media (max-width:880px){
+  .hero,.feature,.channel{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .job{grid-template-columns:1fr;gap:4px}
+  .collage{min-height:300px}
+}
+@media (max-width:560px){
+  .grid,.grid.two{grid-template-columns:1fr}
+  .collage{min-height:230px}
+  .stat b{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:no-preference){ a.card,a.tile,.btn{transition:transform .15s, box-shadow .15s} .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <div class="tags"><span class="chip">Video editor</span><span class="chip">Content creator</span><span class="chip">Social media</span></div>
+      <h1>Syed Moaz <em>Altaf</em></h1>
+      <p class="intro">I edit, write and present videos in Urdu and English. YouTube documentaries, event promos, reels and explainers.</p>
+      <div class="cta">
+        <a class="btn main" href="https://www.youtube.com/watch?v=fZzHQPcj74g" target="_blank" rel="noopener">▶ Watch my showreel</a>
+        <a class="btn" href="#work">See my work</a>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <span class="sticker">452K views</span>
+      <img class="a" src="img/yt-452k.jpg" alt="">
+      <img class="b" src="img/promo-35.jpg" alt="">
+      <img class="c" src="img/yt-50k.jpg" alt="">
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="box stat"><b>452K</b><span>views on a video I presented and edited</span></div>
+    <div class="box stat"><b>Monetised</b><span>YouTube channel I co-founded</span></div>
+    <div class="box stat"><b>3 years</b><span>operations and video at The Arabic Guide</span></div>
+    <div class="box stat"><b>2019</b><span>the year I started editing</span></div>
+  </div>
+
+  <section id="work">
+    <div class="head"><h2>Latest edit</h2><span class="chip" style="background:var(--mint)">2026</span></div>
+    <div class="box feature">
+      <video controls preload="metadata" playsinline poster="forum-promo.jpg">
+        <source src="forum-promo.mp4" type="video/mp4">
+      </video>
+      <div>
+        <span class="chip">Event promo · 1 min</span>
+        <h3>Poultry &amp; Dairy Business and Research Forum</h3>
+        <p>Promo for a forum at PMAS Arid Agriculture University, Rawalpindi. Drone shots of campus, animated stats on Pakistan's livestock sector, speaker cards and music.</p>
+        <div class="frames">
+          <img src="img/promo-25.jpg" alt="Animated statistic over farm footage">
+          <img src="img/promo-45.jpg" alt="Poultry statistic over broiler footage">
+          <img src="img/promo-55.jpg" alt="Speaker cards for the forum">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="youtube">
+    <div class="head"><h2>YouTube</h2><span class="chip" style="background:var(--pink)">2020 – 2021</span></div>
+    <p class="sub">During COVID I co-founded Innovative Learning, an Urdu channel on Pakistan's history, music and people. I edited every episode, made the thumbnails and presented the two biggest videos. The channel got monetised.</p>
+    <div class="channel">
+      <a class="box ch" href="https://www.youtube.com/channel/UCi26OTQlb8t6BNL_24KzLPg" target="_blank" rel="noopener">
+        <span class="chip">Channel</span>
+        <h3>Innovative Learning</h3>
+        <p>Co-founder · editor · presenter · thumbnails</p>
+        <strong style="margin-top:auto">Open channel ↗</strong>
+      </a>
+      <div class="box">
+        <h3 style="font-size:1.2rem">Series I edited</h3>
+        <ul class="series">
+          <li><a href="https://www.youtube.com/playlist?list=PL-WxMNau9LwNTJAJcrZ3EoFRdkCS_6EjL" target="_blank" rel="noopener">Ye Bhi Pakistani Hai ↗</a><span>Pakistan's great personalities</span></li>
+          <li><a href="https://www.youtube.com/playlist?list=PL-WxMNau9LwNnqTqYHNkq9PJ85eR6zgTW" target="_blank" rel="noopener">Nusrat Fateh Ali Khan ↗</a><span>qawwali series</span></li>
+          <li><a href="https://www.youtube.com/playlist?list=PL-WxMNau9LwNVAAGteW6MmbKNskMmpSu2" target="_blank" rel="noopener">History of Samundri ↗</a><span>local history</span></li>
+          <li><strong>Shahenshah-e-Ghazal Mehdi Hassan</strong><span>ghazal series</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid two">
+      <a class="box card" href="https://www.youtube.com/watch?v=NQVZuX_a6Z8" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/yt-452k.jpg" alt="Thumbnail: Ye Bhi Pakistani Hai episode 5"><span class="views">452K views</span><span class="len">8:29</span></div>
+        <div class="txt"><h3>The Pakistani actor who refused to work in India</h3><p>Ye Bhi Pakistani Hai, ep. 5 · I presented, edited and made the thumbnail</p></div>
+      </a>
+      <a class="box card" href="https://www.youtube.com/watch?v=j-Fe_CgEb5g" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/yt-50k.jpg" alt="Thumbnail: Revival of Pakistani Cinema"><span class="views">50K views</span><span class="len">7:38</span></div>
+        <div class="txt"><h3>Why Shaan Shahid turned down Aamir Khan's film</h3><p>Revival of Pakistani Cinema · I presented and edited</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="freelance">
+    <div class="head"><h2>Freelance samples</h2></div>
+    <div class="grid">
+      <a class="box card" href="https://www.youtube.com/watch?v=fZzHQPcj74g" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/yt-showreel.jpg" alt="Showreel still"><span class="len">1:04</span></div>
+        <div class="txt"><h3>Showreel</h3><p>Fashion, wedding and promo cuts</p></div>
+      </a>
+      <a class="box card" href="https://www.youtube.com/watch?v=Y1zvUywtZ-A" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/yt-cashcow.jpg" alt="Cash-cow sample still"><span class="len">10:25</span></div>
+        <div class="txt"><h3>Faceless YouTube video</h3><p>Stock footage, voice-over, captions</p></div>
+      </a>
+      <a class="box card" href="https://www.youtube.com/watch?v=DhvsniEjTvU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/yt-whiteboard.jpg" alt="Whiteboard animation still"><span class="len">0:38</span></div>
+        <div class="txt"><h3>Whiteboard animation</h3><p>Health explainer, hand-drawn style</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="more">
+    <div class="head"><h2>University &amp; Instagram</h2></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <a class="box tile t1" href="https://drive.google.com/drive/folders/13ubOB3VwNX8psV2z4Q1CXrB4GmohROD0" target="_blank" rel="noopener">
+        <span class="chip">Documentary · 2021–22</span><h3>UAF campus documentary</h3><p>Filmed and edited</p><span class="go">Google Drive ↗</span></a>
+      <a class="box tile t2" href="https://www.facebook.com/share/v/1FK7hsHkWg/" target="_blank" rel="noopener">
+        <span class="chip">Event</span><h3>University farewell video</h3><p>Shot and edited for the graduating class</p><span class="go">Facebook ↗</span></a>
+      <a class="box tile t3" href="https://www.instagram.com/thearabicguide/" target="_blank" rel="noopener">
+        <span class="chip">Brand · 2023–26</span><h3>The Arabic Guide</h3><p>Course promos and reels I edited</p><span class="go">Instagram ↗</span></a>
+      <a class="box tile t4" href="https://www.instagram.com/livestockkidunya/" target="_blank" rel="noopener">
+        <span class="chip">New page</span><h3>Livestock Ki Dunya</h3><p>Short videos on livestock and dairy</p><span class="go">Instagram ↗</span></a>
+    </div>
+    <p class="sub" style="margin-top:16px">Personal reels: <a href="https://www.instagram.com/syedmoaz1762/" target="_blank" rel="noopener"><strong>@syedmoaz1762</strong></a></p>
+  </section>
+
+  <section id="experience">
+    <div class="head"><h2>Experience</h2></div>
+    <div class="exp">
+      <div class="box job"><div class="when">Aug 2023 – Nov 2026</div><div>
+        <h3>Operations Manager &amp; Video Editor</h3><p class="org">The Arabic Guide, Islamabad · online Arabic courses</p>
+        <ul><li>Ran daily operations: students, schedules and classes</li><li>Edited course promos and reels for Instagram</li><li>Lead generation, Zoho Forms and sales calls</li></ul></div></div>
+      <div class="box job"><div class="when">2020 – 2023</div><div>
+        <h3>Freelance Video Editor</h3><p class="org">YouTube clients and faceless channels</p>
+        <ul><li>Long-form edits, faceless videos and whiteboard animation</li><li>Thumbnails and channel graphics in Photoshop</li></ul></div></div>
+      <div class="box job"><div class="when">2020 – 2021</div><div>
+        <h3>Co-founder, Editor &amp; Presenter</h3><p class="org">Innovative Learning, YouTube</p>
+        <ul><li>Edited every episode; presented the 452K and 50K view videos</li><li>Channel monetised</li></ul></div></div>
+      <div class="box job"><div class="when">2021 – 2022</div><div>
+        <h3>University Videographer &amp; Photographer</h3><p class="org">University of Agriculture, Faisalabad</p>
+        <ul><li>Campus documentary, farewell and tour videos, reels</li><li>Head of the videography category in a department competition</li></ul></div></div>
+      <div class="box job"><div class="when">Before 2020</div><div>
+        <h3>Wedding Video Editor</h3><p class="org">Click Hood Production</p>
+        <ul><li>Wedding films and highlight videos</li></ul></div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="head"><h2>What I use</h2></div>
+    <div class="skills">
+      <span class="chip">Premiere Pro</span><span class="chip">Photoshop</span><span class="chip">AI video tools</span><span class="chip">Thumbnails</span>
+      <span class="chip">Whiteboard animation</span><span class="chip">Urdu &amp; English scripts</span><span class="chip">On-camera presenting</span><span class="chip">Reels &amp; Shorts</span>
+      <span class="chip">Filming &amp; photography</span><span class="chip">Lead generation</span><span class="chip">Zoho Forms</span><span class="chip">Sales calls</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="box about">
+      <h2 style="font-size:1.8rem">About me</h2>
+      <p>I started with wedding films before COVID. In lockdown, friends and I started a YouTube channel, and I learned to turn long research into short, clear stories. The first video I presented myself crossed 450,000 views.</p>
+      <p>Since then I have edited for clients, filmed my university's documentary and events, and worked three years at an online education business running operations and making their videos. I now use AI tools alongside Premiere Pro and Photoshop. I also have a BS in Dairy Science, so farming and science topics are easy for me to explain.</p>
+    </div>
+  </section>
+
+  <footer class="box">
+    <h2>Need an editor?</h2>
+    <p style="margin-top:6px">Open to video editing and social media roles. Remote, or on-site in Pakistan.</p>
+    <div class="contact">
+      <span class="email" id="email">syedmoaz17@gmail.com</span>
+      <button class="btn main" id="copy" type="button">Copy email</button>
+      <a class="btn" href="https://www.linkedin.com/in/syed-moaz-altaf-8ba160388/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <span class="copied" id="copied" aria-live="polite"></span>
+    </div>
+  </footer>
+</div>
+
+<script>
+document.getElementById('copy').addEventListener('click', function(){
+  var el = document.getElementById('email'), out = document.getElementById('copied');
+  function sel(){ var r=document.createRange(); r.selectNodeContents(el); var s=getSelection(); s.removeAllRanges(); s.addRange(r); out.textContent='Selected. Press Ctrl+C to copy.'; }
+  try { navigator.clipboard.writeText(el.textContent).then(function(){ out.textContent='Email copied'; }, sel); } catch(e){ sel(); }
+});
+</script>
+
+</body>
+</html>
