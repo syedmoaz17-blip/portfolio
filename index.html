@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Syed Moaz Altaf: video editor, content creator and social media. YouTube documentaries, event promos and reels.">
 <meta property="og:title" content="Syed Moaz Altaf Portfolio">
-<meta property="og:image" content="img/yt-452k.jpg">
+<meta property="og:image" content="https://syedmoaz17-blip.github.io/portfolio/img/me-headshot.jpg">
+<link rel="icon" href="img/me-headshot.jpg">
 <title>Syed Moaz Altaf Portfolio</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -117,8 +118,15 @@ a.tile:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .skills .chip:nth-child(4n+1){background:var(--lilac)} .skills .chip:nth-child(4n+2){background:var(--mint)}
 .skills .chip:nth-child(4n+3){background:var(--butter)} .skills .chip:nth-child(4n){background:var(--pink)}
 
-.about{padding:24px;background:#fff;display:grid;gap:12px}
+.about{padding:24px;background:#fff;display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center}
+.about .txt{display:grid;gap:12px;min-width:0}
 .about p{max-width:66ch}
+.polaroid{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:10px 10px 14px;box-shadow:var(--shadow);transform:rotate(-3deg);max-width:260px}
+.polaroid img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.polaroid span{display:block;text-align:center;font:700 .9rem var(--display);margin-top:8px}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.me img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:var(--lilac)}
+.me .hi{background:var(--mint);border:2px solid var(--ink);border-radius:16px 16px 16px 4px;padding:8px 14px;font-weight:700}
 
 footer{margin-block:48px 56px;padding:28px;background:var(--lilac)}
 footer h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
@@ -131,6 +139,8 @@ footer h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
   .stats{grid-template-columns:1fr 1fr}
   .grid{grid-template-columns:1fr 1fr}
   .job{grid-template-columns:1fr;gap:4px}
+  .about{grid-template-columns:1fr}
+  .polaroid{margin-inline:auto !important}
   .collage{min-height:300px}
 }
 @media (max-width:560px){
@@ -146,6 +156,7 @@ footer h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
 <div class="wrap">
   <header class="hero">
     <div>
+      <div class="me"><img src="img/me-headshot.jpg" alt="Syed Moaz Altaf"><span class="hi">Hi, I'm Moaz</span></div>
       <div class="tags"><span class="chip">Video editor</span><span class="chip">Content creator</span><span class="chip">Social media</span></div>
       <h1>Syed Moaz <em>Altaf</em></h1>
       <p class="intro">I edit, write and present videos in Urdu and English. YouTube documentaries, event promos, reels and explainers.</p>
@@ -285,9 +296,12 @@ footer h2{font-size:clamp(1.8rem, 4vw, 2.6rem);font-weight:800}
 
   <section id="about">
     <div class="box about">
+      <figure class="polaroid" style="margin:0"><img src="img/me-library.jpg" alt="Moaz reading at a library desk"><span>Research before every edit</span></figure>
+      <div class="txt">
       <h2 style="font-size:1.8rem">About me</h2>
       <p>I started with wedding films before COVID. In lockdown, friends and I started a YouTube channel, and I learned to turn long research into short, clear stories. The first video I presented myself crossed 450,000 views.</p>
       <p>Since then I have edited for clients, filmed my university's documentary and events, and worked three years at an online education business running operations and making their videos. I now use AI tools alongside Premiere Pro and Photoshop. I also have a BS in Dairy Science, so farming and science topics are easy for me to explain.</p>
+      </div>
     </div>
   </section>
 
